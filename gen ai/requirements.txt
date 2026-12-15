@@ -1,0 +1,17 @@
+langchain 
+langchain-openai
+dotenv
+langchain-google-genai
+streamlit
+langchain-ollama
+langchain-anthropic
+langchain_community 
+langgraph
+pypdf
+pymupdf
+langchain-nvidia-ai-endpoints
+langchain_groq
+langchain-huggingface[full]
+cohere
+qdrant_client
+
