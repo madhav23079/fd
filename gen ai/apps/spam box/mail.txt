@@ -1,0 +1,33 @@
+Subject: Urgent: Verify Your Account
+
+Hello,
+
+This is a fictional example of a fraudulent email created for cybersecurity awareness training.
+
+A suspicious sender may claim that your account has a problem and pressure you to click a link, provide personal information, or share a password.
+
+Example message:
+
+"Dear Customer,
+
+We detected unusual activity on your account. To prevent your account from being suspended, please verify your information immediately using the link below.
+
+[FICTIONAL LINK — DO NOT CLICK]
+
+You must complete verification within 24 hours.
+
+Thank you,
+Account Security Team"
+
+WARNING SIGNS:
+- Creates urgency or threatens account suspension.
+- Asks for passwords, OTPs, banking details, or other sensitive information.
+- Uses a suspicious or unfamiliar sender address.
+- Contains unexpected links or attachments.
+- Uses generic greetings such as "Dear Customer."
+- Contains unusual spelling, grammar, or formatting.
+
+SAFETY TIP:
+Do not click suspicious links or provide sensitive information. Instead, open the organization's official website or app directly and verify the message through an official channel.
+
+This file is fictional and intended only for cybersecurity awareness and fraud-detection practice.
